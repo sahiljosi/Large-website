@@ -36,7 +36,7 @@ const App = () => {
           <Route path='/admin/add-products' element={<AddProducts />} />
           <Route path='/admin/edit-products/:id' element={<EditProducts />} />
           <Route path='/admin/adminquery' element={<AdminQuery />} />
-          <Route path ='/admin/queryreply' element={<QueryReply/>}/>
+          <Route path ='/admin/queryreply/:id' element={<QueryReply/>}/>
 
 
 

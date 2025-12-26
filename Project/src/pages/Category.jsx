@@ -6,7 +6,7 @@ import { GiShinyApple } from "react-icons/gi";
 import { GiNailedFoot } from "react-icons/gi";
 
 
-const Category = () => {
+const Category = ({onselectCat}) => {
 
     {/*  icons use  array throw categry section  multiple store  */ }
     const Categories = [
@@ -14,9 +14,9 @@ const Category = () => {
         { name: "Cafe", icon: <CiCoffeeCup /> },
         { name: "Home", icon: <IoHome /> },
         { name: "Toys", icon: <FaGamepad /> },
-        { name: "Freash", icon: <GiShinyApple /> },
-        { name: "Electonics", icon: <FaLaptop /> },
-        { name: "Mobil", icon: < FaMobile /> },
+        { name: "Fresh", icon: <GiShinyApple /> },
+        { name: "Electronics", icon: <FaLaptop /> },
+        { name: "Mobile", icon: < FaMobile /> },
         { name: "Beauty", icon: <GiNailedFoot /> },
     ];
 
@@ -29,6 +29,7 @@ const Category = () => {
 
                         Categories.map((cat , index)=>(
                             <div key={index} 
+                            onClick={()=>{onselectCat(cat.name)}}
                             className='flex flex-col items-center min-w-[80px] text-sm text-gray-800
                             hover:text-purple-500 hover:cursor-pointer'>
                             

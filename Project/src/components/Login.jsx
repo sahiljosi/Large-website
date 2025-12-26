@@ -25,9 +25,19 @@ const Login = () => {
            //console.log(result)
 
          if(response.ok){
-            
-         toast.success(result.message)
+            if(result.data.userEmail==="admin@gmail.com"){  // admin  email assign and go admin page
+            navigate("/admin/dasboard")
+            toast.success("Welcome admin")
+            }else{
+                 toast.success(result.message)
+         localStorage.setItem("token",result.token)   //token name key then value local storage me save
+         localStorage.setItem("user",result.data._id) //user id save local storage
+        // console.log(result)
          navigate("/")
+
+            }
+            
+         
          }else{
             toast.error(result.message)
          }

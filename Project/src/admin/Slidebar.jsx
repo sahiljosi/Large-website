@@ -19,7 +19,7 @@ const Slidebar = () => {
                 <Link to={'/admin/adminquery'} className='block hover:text-green-600'> Manage Query's
                 <MdOutlineQueryStats className='inline text-red-400'/>
                 </Link>
-                  <Link className='block hover:text-red-600'>Exit the Store
+                  <Link to={"/"} className='block hover:text-red-600'>Exit the Store
                   <IoMdExit className='inline text-red-900'/>
                   </Link>
             </nav>

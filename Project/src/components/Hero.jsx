@@ -26,4 +26,4 @@ text-gray-800'>Fast Delivery..🚀</h1>
   )
 }
 
-export default Hero
+export default Hero 
