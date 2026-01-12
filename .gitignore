@@ -1,12 +1,17 @@
-# Ignore backend dependencies and secrets
+# Global ignores
+node_modules/
+package-lock.json
+.env
+
+# Specific package folders that may appear under node_modules
+node_modules/backend/
+node_modules/project/
+
+# Explicit backend/frontend directories (kept for clarity)
 /backend/node_modules/
 /backend/package-lock.json
 /backend/.env
-
-# Ignore frontend/project dependencies
 /project/node_modules/
 /project/package-lock.json
-
-# Also include capitalized Project folder (case variants)
 /Project/node_modules/
 /Project/package-lock.json
