@@ -152,7 +152,7 @@ const Navbar = () => {
 
             <div className='md:hidden'>
                 <button onClick={toggleMenu} className='text-2xl text-purple-600'>
-                    {isOpen? <FaTimes/>:<FaBars/>}
+                    {isOpen? <FaTimes/>:<FaBars/>}  {/*agar isopen true then show fatimes open otherwise false fabars show       */}   
                 </button>
             </div>
 

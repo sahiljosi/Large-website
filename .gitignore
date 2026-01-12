@@ -1,0 +1,12 @@
+# Ignore backend dependencies and secrets
+/backend/node_modules/
+/backend/package-lock.json
+/backend/.env
+
+# Ignore frontend/project dependencies
+/project/node_modules/
+/project/package-lock.json
+
+# Also include capitalized Project folder (case variants)
+/Project/node_modules/
+/Project/package-lock.json

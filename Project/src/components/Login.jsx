@@ -5,7 +5,7 @@ import { FaEye , FaEyeSlash  } from "react-icons/fa";
 import {toast } from "react-hot-toast"
 const Login = () => {
 
-    const navigate = useNavigate()
+    const navigate = useNavigate()    //use close button top in the form
     const [showPassword, setShowPassword] =useState(false)  //when true then password show and when false than pass text
         
      const [login ,setlogin] =  useState({loginEmail:"", loginPass:""})
@@ -58,7 +58,7 @@ const Login = () => {
             <div className='bg-white w-full max-w-md p-6
          rounded-xl shadow-xl relative'>
                 <button
-                    onClick={(() => { navigate("/") })}
+                    onClick={(() => { navigate("/") })}      /* close button and go homepage */
                     className='absolute top-3 right-3 text-gray-700 hover:text-red-600
              text-xl'>
                     <IoIosCloseCircle />
@@ -84,7 +84,7 @@ const Login = () => {
 
                     <div className='relative' >
                         <input
-                            type={showPassword ? "password" : "text"}  // when password true and then show pass 
+                            type={showPassword ? "password" : "text"}  // when password true and then show pass otherwise textshow
                             name="loginPass" value={login.loginPass}
                             onChange={handleChange}
                              id="" placeholder='Enter Your Password'

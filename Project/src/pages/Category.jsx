@@ -9,7 +9,7 @@ import { GiNailedFoot } from "react-icons/gi";
 const Category = ({onselectCat}) => {
 
     {/*  icons use  array throw categry section  multiple store  */ }
-    const Categories = [
+    const Categories = [          // make array and multiple section store
         { name: "All", icon: <FaBagShopping /> },
         { name: "Cafe", icon: <CiCoffeeCup /> },
         { name: "Home", icon: <IoHome /> },
