@@ -1,8 +1,8 @@
-node_modules/
-package-lock.json
-.env
-build/
+#   backend
+backend/node_modules/
+backend/.env
+backend/package-lock.json
 
-# backend specific ignores
-node_modules/
-.env
+# Project
+Project/node_modules/
+Project/package-lock.json
